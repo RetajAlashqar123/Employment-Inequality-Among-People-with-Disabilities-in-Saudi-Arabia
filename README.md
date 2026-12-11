@@ -86,6 +86,14 @@ However, they do not directly link individual financial-assistance recipients to
 
 Data preparation was performed using **Python and Pandas in Google Colab**.
 
+
+The datasets were cleaned, transformed, and prepared for Tableau using Python and Pandas in Google Colab.
+
+The notebook documents the data preparation process used in this research.
+
+🔗 **[View the Data Cleaning Notebook on Google Colab](https://colab.research.google.com/drive/1XQxWOBu8J9tyz0NXQuHreGxCTnuRv2Sr?usp=sharing)**
+
+
 The preparation process includes:
 
 - Inspecting the original datasets and their attributes.
