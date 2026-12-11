@@ -119,6 +119,34 @@ These heatmaps provide an initial overview of employment-related patterns and he
 
 The charts are descriptive and do not establish employment rates or prove that differences are caused by discrimination.
 
+
+## Employment Heatmap Visualizations
+
+The following heatmaps explore reported employment-count ranges among people with disabilities in Saudi Arabia, categorized by age group, disability type, and gender.
+
+The visualizations are available in both English and Arabic. Purple represents women, while blue represents men.
+
+### Female Employment Heatmap — English
+
+![Female Employment Heatmap - English](https://github.com/RetajAlashqar123/Employment-Inequality-Among-People-with-Disabilities-in-Saudi-Arabia/blob/main/Employment%20Count%20Bands%20by%20Age%20and%20Disability%20%20Heatmap%20-/Employment%20by%20Age%20and%20Disability%20women%20en.png)
+
+### Male Employment Heatmap — English
+
+![Male Employment Heatmap - English](https://github.com/RetajAlashqar123/Employment-Inequality-Among-People-with-Disabilities-in-Saudi-Arabia/blob/main/Employment%20Count%20Bands%20by%20Age%20and%20Disability%20%20Heatmap%20-/Employment%20by%20Age%20and%20Disability%20men%20en.png)
+
+### خريطة التوظيف الحرارية للنساء — العربية
+
+![Female Employment Heatmap - Arabic](https://github.com/RetajAlashqar123/Employment-Inequality-Among-People-with-Disabilities-in-Saudi-Arabia/blob/main/Employment%20Count%20Bands%20by%20Age%20and%20Disability%20%20Heatmap%20-/Employment%20by%20Age%20and%20Disability%20women%20ar.png)
+
+### خريطة التوظيف الحرارية للرجال — العربية
+
+![Male Employment Heatmap - Arabic](https://github.com/RetajAlashqar123/Employment-Inequality-Among-People-with-Disabilities-in-Saudi-Arabia/blob/main/Employment%20Count%20Bands%20by%20Age%20and%20Disability%20%20Heatmap%20-/Employment%20by%20Age%20and%20Disability%20men%20ar.png)
+
+---
+
+**Note:** These visualizations use reported employment-count bands rather than exact population counts. The charts are descriptive and do not represent employment rates.
+
+
 ## Tools and Technologies
 
 - **Python:** Data processing and preparation
